@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc/main/",
     "githubUrl": "https://github.com/christianpriyohad78/net-misc"
   },
-  "generatedAt": "2026-12-19T21:54:43Z",
-  "count": 2,
+  "generatedAt": "2026-12-19T22:16:54Z",
+  "count": 3,
   "clips": [
     {
       "id": "Alita Battle Angel",
@@ -98,6 +98,76 @@
           "label": "English",
           "src": "Corpse Bride/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-2/main/Corpse%20Bride/subs/english.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Guillermo del Toros Pinocchio",
+      "folder": "Guillermo del Toros Pinocchio",
+      "title": "Guillermo del Toros Pinocchio",
+      "description": "",
+      "tags": [],
+      "repo": "christianpriyohad78/net-misc-data-3",
+      "branch": "main",
+      "src": "Guillermo del Toros Pinocchio/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-3/main/Guillermo%20del%20Toros%20Pinocchio/master.m3u8",
+      "thumbnail": "Guillermo del Toros Pinocchio/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-3/main/Guillermo%20del%20Toros%20Pinocchio/thumb.jpg",
+      "duration": 7298.39,
+      "durationLabel": "2:01:38",
+      "segments": 1460,
+      "fileCount": 2080,
+      "sizeMB": 4756.16,
+      "createdAt": "2026-12-19T22:02:00Z",
+      "imdbId": "tt1488589",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Guillermo del Toros Pinocchio/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-3/main/Guillermo%20del%20Toros%20Pinocchio/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesian_forced",
+          "lang": "id",
+          "label": "Indonesia (Forced)",
+          "src": "Guillermo del Toros Pinocchio/subs/indonesian_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-3/main/Guillermo%20del%20Toros%20Pinocchio/subs/indonesian_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Guillermo del Toros Pinocchio/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-3/main/Guillermo%20del%20Toros%20Pinocchio/subs/english.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese_forced",
+          "lang": "ja",
+          "label": "Japanese (Forced)",
+          "src": "Guillermo del Toros Pinocchio/subs/japanese_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-3/main/Guillermo%20del%20Toros%20Pinocchio/subs/japanese_forced.vtt",
           "default": false
         }
       ]
