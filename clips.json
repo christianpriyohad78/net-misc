@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc/main/",
     "githubUrl": "https://github.com/christianpriyohad78/net-misc"
   },
-  "generatedAt": "2026-12-19T22:32:37Z",
-  "count": 4,
+  "generatedAt": "2026-12-19T22:41:19Z",
+  "count": 5,
   "clips": [
     {
       "id": "Alita Battle Angel",
@@ -238,6 +238,76 @@
           "label": "Japanese (Forced)",
           "src": "Puss in Boots The Last Wish/subs/japanese_forced.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-4/main/Puss%20in%20Boots%20The%20Last%20Wish/subs/japanese_forced.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Shrek Forever After",
+      "folder": "Shrek Forever After",
+      "title": "Shrek Forever After",
+      "description": "",
+      "tags": [],
+      "repo": "christianpriyohad78/net-misc-data-5",
+      "branch": "main",
+      "src": "Shrek Forever After/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-5/main/Shrek%20Forever%20After/master.m3u8",
+      "thumbnail": "Shrek Forever After/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-5/main/Shrek%20Forever%20After/thumb.jpg",
+      "duration": 5358.04,
+      "durationLabel": "1:29:18",
+      "segments": 766,
+      "fileCount": 1224,
+      "sizeMB": 2575.93,
+      "createdAt": "2026-12-19T22:33:13Z",
+      "imdbId": "tt0892791",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Shrek Forever After/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-5/main/Shrek%20Forever%20After/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Shrek Forever After/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-5/main/Shrek%20Forever%20After/subs/english.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese_simplified",
+          "lang": "zh",
+          "label": "Chinese (Simplified)",
+          "src": "Shrek Forever After/subs/chinese_simplified.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-5/main/Shrek%20Forever%20After/subs/chinese_simplified.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese_traditional",
+          "lang": "zh",
+          "label": "Chinese (Traditional)",
+          "src": "Shrek Forever After/subs/chinese_traditional.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-5/main/Shrek%20Forever%20After/subs/chinese_traditional.vtt",
           "default": false
         }
       ]
