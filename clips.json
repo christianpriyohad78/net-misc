@@ -1,0 +1,68 @@
+{
+  "repo": {
+    "owner": "christianpriyohad78",
+    "name": "net-misc",
+    "branch": "main",
+    "pagesUrl": "https://christianpriyohad78.github.io/net-misc/",
+    "rawUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc/main/",
+    "githubUrl": "https://github.com/christianpriyohad78/net-misc"
+  },
+  "generatedAt": "2026-12-19T21:44:30Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Alita Battle Angel",
+      "folder": "Alita Battle Angel",
+      "title": "Alita Battle Angel",
+      "description": "",
+      "tags": [],
+      "repo": "christianpriyohad78/net-misc-data-1",
+      "branch": "main",
+      "src": "Alita Battle Angel/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-1/main/Alita%20Battle%20Angel/master.m3u8",
+      "thumbnail": "Alita Battle Angel/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-1/main/Alita%20Battle%20Angel/thumb.jpg",
+      "duration": 7404.87,
+      "durationLabel": "2:03:25",
+      "segments": 1058,
+      "fileCount": 1684,
+      "sizeMB": 3614.05,
+      "createdAt": "2026-12-19T21:33:41Z",
+      "imdbId": "tt0437086",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Alita Battle Angel/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-1/main/Alita%20Battle%20Angel/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Alita Battle Angel/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-1/main/Alita%20Battle%20Angel/subs/english.vtt",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
