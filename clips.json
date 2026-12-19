@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc/main/",
     "githubUrl": "https://github.com/christianpriyohad78/net-misc"
   },
-  "generatedAt": "2026-12-19T22:16:54Z",
-  "count": 3,
+  "generatedAt": "2026-12-19T22:32:37Z",
+  "count": 4,
   "clips": [
     {
       "id": "Alita Battle Angel",
@@ -168,6 +168,76 @@
           "label": "Japanese (Forced)",
           "src": "Guillermo del Toros Pinocchio/subs/japanese_forced.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-3/main/Guillermo%20del%20Toros%20Pinocchio/subs/japanese_forced.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Puss in Boots The Last Wish",
+      "folder": "Puss in Boots The Last Wish",
+      "title": "Puss in Boots The Last Wish",
+      "description": "",
+      "tags": [],
+      "repo": "christianpriyohad78/net-misc-data-4",
+      "branch": "main",
+      "src": "Puss in Boots The Last Wish/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-4/main/Puss%20in%20Boots%20The%20Last%20Wish/master.m3u8",
+      "thumbnail": "Puss in Boots The Last Wish/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-4/main/Puss%20in%20Boots%20The%20Last%20Wish/thumb.jpg",
+      "duration": 6141.48,
+      "durationLabel": "1:42:21",
+      "segments": 878,
+      "fileCount": 1400,
+      "sizeMB": 2951.72,
+      "createdAt": "2026-12-19T22:23:10Z",
+      "imdbId": "tt3915174",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Puss in Boots The Last Wish/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-4/main/Puss%20in%20Boots%20The%20Last%20Wish/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesian_forced",
+          "lang": "id",
+          "label": "Indonesia (Forced)",
+          "src": "Puss in Boots The Last Wish/subs/indonesian_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-4/main/Puss%20in%20Boots%20The%20Last%20Wish/subs/indonesian_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Puss in Boots The Last Wish/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-4/main/Puss%20in%20Boots%20The%20Last%20Wish/subs/english.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese_forced",
+          "lang": "ja",
+          "label": "Japanese (Forced)",
+          "src": "Puss in Boots The Last Wish/subs/japanese_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-4/main/Puss%20in%20Boots%20The%20Last%20Wish/subs/japanese_forced.vtt",
           "default": false
         }
       ]
