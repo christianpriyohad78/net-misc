@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc/main/",
     "githubUrl": "https://github.com/christianpriyohad78/net-misc"
   },
-  "generatedAt": "2026-12-20T00:03:09Z",
-  "count": 7,
+  "generatedAt": "2026-12-20T03:43:28Z",
+  "count": 8,
   "clips": [
     {
       "id": "Alita Battle Angel",
@@ -517,6 +517,51 @@
           "label": "Chinese (Traditional)",
           "src": "Shrek Forever After/subs/chinese_traditional.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-5/main/Shrek%20Forever%20After/subs/chinese_traditional.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Wicked Movie 4K",
+      "folder": "Wicked Movie 4K",
+      "title": "Wicked Movie 4K",
+      "description": "",
+      "tags": [],
+      "repo": "christianpriyohad78/net-misc-data-8",
+      "branch": "main",
+      "src": "Wicked Movie 4K/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-8/main/Wicked%20Movie%204K/index.m3u8",
+      "thumbnail": "Wicked Movie 4K/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-8/main/Wicked%20Movie%204K/thumb.jpg",
+      "duration": 9702.44,
+      "durationLabel": "2:41:42",
+      "segments": 4852,
+      "fileCount": 4858,
+      "sizeMB": 13242.54,
+      "createdAt": "2026-12-20T02:37:56Z",
+      "subtitles": [
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Wicked Movie 4K/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-8/main/Wicked%20Movie%204K/subs/english_cc.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc_2",
+          "lang": "en",
+          "label": "English (CC) #2",
+          "src": "Wicked Movie 4K/subs/english_cc_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-8/main/Wicked%20Movie%204K/subs/english_cc_2.vtt",
+          "default": false
+        },
+        {
+          "id": "french",
+          "lang": "fr",
+          "label": "French",
+          "src": "Wicked Movie 4K/subs/french.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-8/main/Wicked%20Movie%204K/subs/french.vtt",
           "default": false
         }
       ]
