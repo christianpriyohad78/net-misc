@@ -7,7 +7,7 @@
     "rawUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc/main/",
     "githubUrl": "https://github.com/christianpriyohad78/net-misc"
   },
-  "generatedAt": "2026-12-20T04:45:35Z",
+  "generatedAt": "2026-12-20T04:51:14Z",
   "count": 9,
   "clips": [
     {
@@ -618,7 +618,9 @@
           "remoteUrl": "https://raw.githubusercontent.com/christianpriyohad78/net-misc-data-8/main/Wicked%20Movie%204K/subs/french.vtt",
           "default": false
         }
-      ]
+      ],
+      "imdbId": "tt1262426",
+      "thumbVersion": "1797742274"
     }
   ]
 }
